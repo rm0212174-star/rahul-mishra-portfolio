@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowDown, ArrowUpRight, Code2, ExternalLink, Layers, Sparkles, X } from 'lucide-react';
 import { BIOBUDDY_FEATURES, GASTRIC_WORKFLOW, PERSONAL } from '../data/portfolioData';
+import KineticHeading3D from './KineticHeading3D';
 
 const HEATMAP_CELLS = [
   0.85, 0.22, 0.74, 0.15, 0.91, 0.34, 0.65, 0.18,
@@ -24,12 +25,14 @@ export default function ProjectsShowcase() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-14">
-          <p className="font-mono-tech mb-2 text-[11px] tracking-[0.25em] text-[#FF4D1C] uppercase">
-            03 // FEATURED WORK
-          </p>
-          <h2 className="font-display text-5xl font-bold uppercase leading-[0.92] tracking-tight text-white sm:text-7xl">
-            FEATURED PROJECTS
-          </h2>
+          <KineticHeading3D
+            eyebrow="03 // FEATURED WORK"
+            title="FEATURED PROJECTS"
+            accentWord="PROJECTS"
+            subtitle="Independent computational biology research and full-stack AI platforms."
+            size="xl"
+            tiled
+          />
         </div>
 
         <div className="space-y-16">
@@ -48,9 +51,15 @@ export default function ProjectsShowcase() {
                     </span>
                   </div>
 
-                  <h3 className="font-display mt-4 text-3xl font-bold uppercase leading-tight text-white sm:text-4xl">
-                    Bioinformatics Analysis of Gastric Cancer Using GSE17154 Dataset
-                  </h3>
+                  <KineticHeading3D
+                    title="GASTRIC CANCER ANALYSIS"
+                    accentWord="CANCER"
+                    subtitle="Using NCBI GEO GSE17154 Dataset · Platform GPL6699"
+                    size="md"
+                    as="h3"
+                    tiled={false}
+                    className="mt-4"
+                  />
 
                   <p className="mt-4 text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
                     An independent bioinformatics project focused on exploring gene expression data
@@ -240,9 +249,15 @@ export default function ProjectsShowcase() {
                     </span>
                   </div>
 
-                  <h3 className="font-display mt-4 text-3xl font-bold uppercase leading-tight text-white sm:text-4xl">
-                    BioBuddy — AI Study and Laboratory Assistant for Biotechnology Students
-                  </h3>
+                  <KineticHeading3D
+                    title="BIOBUDDY"
+                    accentWord="BIOBUDDY"
+                    subtitle="AI Study and Laboratory Assistant for Biotechnology Students"
+                    size="md"
+                    as="h3"
+                    tiled={false}
+                    className="mt-4"
+                  />
 
                   <p className="mt-4 text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
                     BioBuddy is an AI-powered learning platform designed to support biotechnology

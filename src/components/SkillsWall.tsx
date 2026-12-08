@@ -8,6 +8,7 @@ import {
   COMPUTATIONAL_SKILLS,
   LAB_SKILLS_GROUPED,
 } from '../data/portfolioData';
+import KineticHeading3D from './KineticHeading3D';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -94,15 +95,19 @@ export default function SkillsWall() {
 
         {/* Computational & Programming Skills */}
         <div className="mb-16">
-          <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center gap-3">
-              <Cpu className="h-5 w-5 text-[#FF4D1C]" />
-              <h3 className="font-display text-3xl font-bold uppercase tracking-tight text-white">
-                COMPUTATIONAL &amp; PROGRAMMING SKILLS
-              </h3>
-            </div>
-            <span className="font-mono-tech border border-white/15 px-3 py-1 text-[10px] tracking-[0.2em] text-[#8E929B] uppercase">
-              HONEST PROFICIENCY: BEGINNER LEVEL
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+            <KineticHeading3D
+              eyebrow="COMPUTATIONAL & PROGRAMMING"
+              title="TECHNICAL SKILLS"
+              accentWord="SKILLS"
+              subtitle="Honest proficiency: Beginner level across core programming and data tools."
+              size="lg"
+              as="h3"
+              tiled
+            />
+            <span className="font-mono-tech inline-flex items-center gap-2 border border-white/15 px-3 py-1 text-[10px] tracking-[0.2em] text-[#8E929B] uppercase">
+              <Cpu className="h-3.5 w-3.5 text-[#FF4D1C]" />
+              BEGINNER LEVEL
             </span>
           </div>
 
@@ -131,11 +136,17 @@ export default function SkillsWall() {
 
         {/* Bioinformatics & Computational Biology */}
         <div className="mb-16">
-          <div className="mb-6 flex items-center gap-3">
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+            <KineticHeading3D
+              eyebrow="COMPUTATIONAL BIOLOGY"
+              title="BIOINFORMATICS"
+              accentWord="BIOINFORMATICS"
+              subtitle="Documented transcriptomic workflows, GEO exploration, and biological interpretation."
+              size="lg"
+              as="h3"
+              tiled
+            />
             <Dna className="h-5 w-5 text-[#FF4D1C]" />
-            <h3 className="font-display text-3xl font-bold uppercase tracking-tight text-white">
-              BIOINFORMATICS &amp; COMPUTATIONAL BIOLOGY
-            </h3>
           </div>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -156,13 +167,16 @@ export default function SkillsWall() {
 
         {/* Laboratory & Experimental Skills — Strictly separated into 3 tiers */}
         <div>
-          <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center gap-3">
-              <Microscope className="h-5 w-5 text-[#FF4D1C]" />
-              <h3 className="font-display text-3xl font-bold uppercase tracking-tight text-white">
-                LABORATORY &amp; EXPERIMENTAL SKILLS
-              </h3>
-            </div>
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+            <KineticHeading3D
+              eyebrow="WET-LAB & EXPERIMENTAL"
+              title="LABORATORY SKILLS"
+              accentWord="LABORATORY"
+              subtitle="Separated strictly into hands-on experience, coursework exposure, and theory."
+              size="lg"
+              as="h3"
+              tiled
+            />
             <div className="flex flex-wrap gap-2">
               {(['handsOn', 'courseworkExposure', 'theoreticalKnowledge'] as const).map((key) => (
                 <button

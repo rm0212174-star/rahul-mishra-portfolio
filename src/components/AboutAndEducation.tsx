@@ -3,6 +3,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { GraduationCap, Sparkles } from 'lucide-react';
 import { ABOUT_HIGHLIGHTS, EDUCATION, MARQUEE_ITEMS } from '../data/portfolioData';
+import KineticHeading3D from './KineticHeading3D';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -51,14 +52,14 @@ export default function AboutAndEducation() {
         {/* Editorial Intro Split (matching reference video 00:17-00:19) */}
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="about-reveal lg:col-span-5">
-            <p className="font-mono-tech mb-3 text-[11px] tracking-[0.25em] text-[#FF4D1C] uppercase">
-              01 // ABOUT ME
-            </p>
-            <h2 className="font-display text-5xl font-bold uppercase leading-[0.92] tracking-tight text-white sm:text-7xl">
-              BEYOND
-              <br />
-              THE LAB<span className="text-[#FF4D1C]">.</span>
-            </h2>
+            <KineticHeading3D
+              eyebrow="01 // BEYOND THE LAB"
+              title="ABOUT ME"
+              accentWord="ME"
+              subtitle="Combining biological sciences with computational technologies."
+              size="xl"
+              tiled
+            />
 
             <div className="mt-8 flex flex-wrap gap-2">
               {ABOUT_HIGHLIGHTS.map((item) => (
@@ -115,17 +116,15 @@ export default function AboutAndEducation() {
         {/* Interactive Education Timeline */}
         <div className="edu-timeline mt-20">
           <div className="about-reveal mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-            <div>
-              <p className="font-mono-tech mb-2 text-[11px] tracking-[0.25em] text-[#FF4D1C] uppercase">
-                ACADEMIC TIMELINE
-              </p>
-              <h3 className="font-display text-4xl font-bold uppercase tracking-tight text-white sm:text-5xl">
-                EDUCATION
-              </h3>
-            </div>
-            <p className="font-mono-tech text-xs tracking-wider text-[#8E929B]">
-              LIFE SCIENCES → BIOTECHNOLOGY &amp; COMPUTATION
-            </p>
+            <KineticHeading3D
+              eyebrow="ACADEMIC TIMELINE"
+              title="MY EDUCATION"
+              accentWord="EDUCATION"
+              subtitle="Life Sciences → Biotechnology & Computation"
+              size="lg"
+              as="h3"
+              tiled
+            />
           </div>
 
           <div className="relative pl-6 sm:pl-10">

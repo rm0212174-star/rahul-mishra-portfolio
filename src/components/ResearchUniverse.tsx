@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { RESEARCH_NODES } from '../data/portfolioData';
 import BiotechArcadeGame from './BiotechArcadeGame';
+import KineticHeading3D from './KineticHeading3D';
 
 export default function ResearchUniverse() {
   const [activeNodeId, setActiveNodeId] = useState<string>(RESEARCH_NODES[0].id);
@@ -15,14 +16,14 @@ export default function ResearchUniverse() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-12">
-          <p className="font-mono-tech mb-2 text-[11px] tracking-[0.25em] text-[#FF4D1C] uppercase">
-            04 // RESEARCH UNIVERSE
-          </p>
-          <h2 className="font-display text-5xl font-bold uppercase leading-[0.92] tracking-tight text-white sm:text-7xl">
-            QUESTIONS THAT DRIVE
-            <br />
-            MY CURIOSITY<span className="text-[#FF4D1C]">.</span>
-          </h2>
+          <KineticHeading3D
+            eyebrow="04 // SCIENTIFIC UNIVERSE"
+            title="RESEARCH INTERESTS"
+            accentWord="RESEARCH"
+            subtitle="Questions that drive my curiosity across 10 interconnected biological domains."
+            size="xl"
+            tiled
+          />
         </div>
 
         {/* Interactive Node Graph + Question Display */}

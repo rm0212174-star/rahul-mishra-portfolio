@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowUp, ArrowUpRight, Check, Copy, Mail, Send } from 'lucide-react';
 import { PERSONAL } from '../data/portfolioData';
+import KineticHeading3D from './KineticHeading3D';
 
 export default function ContactAndFooter() {
   const [copied, setCopied] = useState(false);
@@ -59,16 +60,14 @@ export default function ContactAndFooter() {
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
             {/* Left Heading & Direct Links (matching 00:38-00:42 of reference video) */}
             <div className="lg:col-span-6">
-              <p className="font-mono-tech mb-3 text-[11px] tracking-[0.25em] text-[#FF4D1C] uppercase">
-                07 // CONTACT
-              </p>
-              <h2 className="font-display text-5xl font-bold uppercase leading-[0.92] tracking-tight text-white sm:text-7xl">
-                LET&apos;S CREATE
-                <br />
-                SOMETHING
-                <br />
-                <span className="text-[#FF4D1C]">MEANINGFUL.</span>
-              </h2>
+              <KineticHeading3D
+                eyebrow="07 // CONTACT"
+                title="LET'S CONNECT"
+                accentWord="CONNECT"
+                subtitle="Let's create something meaningful in biotechnology, genomics, and AI."
+                size="xl"
+                tiled
+              />
 
               <p className="mt-6 max-w-md text-sm leading-relaxed text-[#8E929B] sm:text-base">
                 Interested in biotechnology, computational biology, genomics, research collaborations
