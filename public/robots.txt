@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rahul-mishra-portfolio-green.vercel.app/sitemap.xml
